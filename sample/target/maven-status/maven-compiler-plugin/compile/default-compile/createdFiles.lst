@@ -1,0 +1,3 @@
+org\hiero\spring\sample\events\Application.class
+org\hiero\spring\sample\events\EventLoggingService.class
+org\hiero\spring\sample\events\EventsController.class
